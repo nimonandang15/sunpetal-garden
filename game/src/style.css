@@ -1,0 +1,5 @@
+/* Sunpetal Acres — page chrome around the canvas. The game itself is drawn on the canvas. */
+html, body { margin: 0; padding: 0; background: #2e4a2a; }
+#wrap { max-width: 980px; margin: 0 auto; padding: 10px; text-align: center; }
+#game { width: 960px; height: 640px; max-width: 100%; border-radius: 12px; box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45); cursor: pointer; background: #cdebb0; }
+#caption { color: #e8f3d8; font: 14px Georgia, serif; line-height: 1.5; margin: 10px 4px 0; }
